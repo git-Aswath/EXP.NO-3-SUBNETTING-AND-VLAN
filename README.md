@@ -87,10 +87,16 @@ end
 write memory
 ```
 # CIRCUIT DIAGRAM
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/2bf993c5-5d89-460c-a734-b1c87fcc0531" />
+
+
+<img width="1584" height="1002" alt="image" src="https://github.com/user-attachments/assets/e45267b9-d13c-4956-bef7-20b5e11feb54" />
+
 
 # OUTPUT
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3e583280-e3bc-429f-9b38-aa0457dbba64" />
+
+
+<img width="1436" height="1080" alt="image" src="https://github.com/user-attachments/assets/55674ab9-823d-48f5-827d-ca9d3bc66870" />
+
 
 # RESULT
 
